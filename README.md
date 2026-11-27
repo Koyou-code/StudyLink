@@ -29,3 +29,10 @@ Azure が生成する GitHub Actions ワークフローを使って公開しま�
 - `styles.css`: レスポンシブデザイン
 - `app.js`: 質問・回答・検索などのブラウザー側処理
 - `staticwebapp.config.json`: Azure Static Web Apps のルーティングと応答ヘッダー設定
+
+
+## 公開先
+
+- Azure Static Web Apps: https://zealous-moss-03290e510.6.azurestaticapps.net
+- GitHub: https://github.com/Koyou-code/StudyLink
+- Azure のホスティングプラン: Free
