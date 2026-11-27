@@ -54,4 +54,4 @@
 | 投稿時の注意表示 | 投稿フォームに「本名、住所、連絡先などの個人情報を書かないでください」と表示する | 必須 |
 
 サイトのURL：未公開（Azure Static Web Apps へのデプロイ後に記入）  
-GitHubリポジトリのURL：未作成（GitHub へのログイン後に作成）
+GitHubリポジトリのURL：https://github.com/Koyou-code/StudyLink
