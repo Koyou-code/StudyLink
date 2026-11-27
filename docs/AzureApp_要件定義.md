@@ -53,5 +53,5 @@
 | 「分かった」ボタン | 回答ごとのボタンを押すと、役に立った数を表示する | できれば |
 | 投稿時の注意表示 | 投稿フォームに「本名、住所、連絡先などの個人情報を書かないでください」と表示する | 必須 |
 
-サイトのURL：未公開（Azure Static Web Apps へのデプロイ後に記入）  
+サイトのURL：https://koyou-code.github.io/StudyLink/（GitHub Pages で公開）  
 GitHubリポジトリのURL：https://github.com/Koyou-code/StudyLink
