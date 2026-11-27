@@ -33,6 +33,6 @@ Azure が生成する GitHub Actions ワークフローを使って公開しま�
 
 ## 公開先
 
-- Azure Static Web Apps: https://zealous-moss-03290e510.6.azurestaticapps.net
-- GitHub: https://github.com/Koyou-code/StudyLink
-- Azure のホスティングプラン: Free
+- 公開サイト（GitHub Pages）: https://koyou-code.github.io/StudyLink/
+- GitHub リポジトリ: https://github.com/Koyou-code/StudyLink
+- Azure Static Web Apps: Free プランのリソースは作成済み。GitHub Actions のデプロイ資格情報を更新するまで公開は保留。
